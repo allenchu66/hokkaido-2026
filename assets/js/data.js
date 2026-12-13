@@ -73,6 +73,10 @@ window.TRIP = {
       when: "飯後自由採購・24 小時營業",
       note: "南3条西4丁目12-1，狸小路 4 丁目。可留到公仔、扭蛋店之後再逛；請選「本店」，與別館營業時間不同。",
       map: "MEGAドン・キホーテ 札幌狸小路本店", links: [{ t: "官方營業資訊", u: "https://www.donki.com/store/shop_detail.php?shop_id=555" }] },
+    natorigawa: { name: "名取川靴店", zh: "雪靴・冬靴", kind: "shop",
+      when: "12/17（四）18:10–18:55・10:00–19:00",
+      note: "南3条西2丁目11，狸小路 2 丁目，從飯店沿狸小路走約 10 分鐘。19:00 關門、不定休，可先打 011-251-2266 確認。網友說雪靴款式多，便宜的到名牌都有，店員會幫忙找尺寸；不太會英文，用翻譯軟體溝通。挑鞋底防滑紋明顯、防水的款式，穿厚襪試穿。在日本就要穿，另外結帳、不辦免稅。",
+      map: "名取川靴店 札幌", links: [{ t: "狸小路商店街店舖資訊", u: "https://tanukikoji.or.jp/shop-search/shop_search-359/" }] },
     mybasket: { name: "まいばすけっと 南2条西8丁目店", zh: "飯店附近小型超市", kind: "shop",
       when: "回飯店前備選・07:00–23:00",
       note: "南2条西8丁目7番地，靠近狸小路飯店，可補買飲料、早餐或宵夜。想逛超市就提早結束遊樂／唐吉採購，23:00 前完成購物；折扣與剩餘商品以當天為準。",
@@ -99,7 +103,7 @@ window.TRIP = {
       map: "ダイイチ ココノススキノ店", links: [{ t: "商場各樓層營業時間", u: "https://cocono-susukino.jp/facility/detail/2" }, { t: "超市官方店頁", u: "https://cocono-susukino.jp/shop/detail/2F000001?tenant_cd=2F000001" }] },
     potapota: { name: "ぽたぽたいちご 本店", zh: "草莓大福・moyuk SAPPORO", kind: "food",
       when: "12/17（四）19:00–19:15", status: "現場購買", statusTone: "calm",
-      note: "札幌市中央區南2条西3丁目20，moyuk SAPPORO 的 OMOTASE-HONPO 內。官網營業時間 10:00–21:00；逛完三越 UNIQLO 後順路買草莓大福，再走去大黑屋。口味、價格與供應以現場為準；若排隊較久，優先保留 19:30 晚餐訂位。",
+      note: "札幌市中央區南2条西3丁目20，moyuk SAPPORO 的 OMOTASE-HONPO 內。官網營業時間 10:00–21:00；在名取川靴店買完雪靴後走約 2 分鐘過來買草莓大福，再走去大黑屋。口味、價格與供應以現場為準；若排隊較久，優先保留 19:30 晚餐訂位。",
       map: "ぽたぽたいちご モユクサッポロ オモタセホンポ", links: [{ t: "官方商品／店舖資訊", u: "https://www.potapota15.com/" }] },
     daikokuya: { name: "旭川成吉思汗 大黒屋 札幌2號店", zh: "成吉思汗烤羊肉", kind: "food", img: "jingisukan", sample: true,
       when: "12/17（四）19:30", status: "已訂位", statusTone: "ok",
@@ -318,23 +322,24 @@ window.TRIP = {
   days: [
     {
       n: 1, date: "2026-12-17", md: "12.17", dow: "THU", dowZh: "四",
-      title: "抵達札幌", sub: "UNIQLO・草莓大福・成吉思汗・狸小路購物",
-      focus: "入住、UNIQLO 買保暖衣、ぽたぽたいちご 草莓大福、19:30 大黑屋、飯後公仔與扭蛋自由逛",
+      title: "抵達札幌", sub: "機場 UNIQLO・雪靴・草莓大福・成吉思汗",
+      focus: "機場 UNIQLO 買保暖衣、入住、名取川靴店買雪靴、ぽたぽたいちご 草莓大福、19:30 大黑屋、飯後公仔與扭蛋自由逛",
       cover: "tanuki",
       route: [
         { at: "cts", area: "新千歲機場" }, { at: "station", by: "train", pass: true, area: "札幌市區" }, { at: "granbell", by: "subway" },
-        { at: "uniqlo", by: "walk" }, { at: "potapota", by: "walk" }, { at: "daikokuya", by: "walk" }, { at: "surugaya", by: "walk" },
+        { at: "natorigawa", by: "walk" }, { at: "potapota", by: "walk" }, { at: "daikokuya", by: "walk" }, { at: "surugaya", by: "walk" },
         { at: "cpla", by: "walk" }, { at: "taito", by: "walk" }, { at: "granbell", by: "walk" }
       ],
-      spots: ["station", "granbell", "potapota", "daikokuya", "tanuki", "surugaya", "cpla", "taito", "donki", "mybasket"],
+      spots: ["station", "granbell", "natorigawa", "potapota", "daikokuya", "tanuki", "surugaya", "cpla", "taito", "donki", "mybasket"],
       timeline: [
         { t: "08:30", title: "台中機場集合", note: "原行程", type: "move" },
         { t: "10:20", t2: "15:00", title: "台中 → 新千歲機場（JX318）", note: "原航班時間，仍以機票為準", type: "move" },
-        { t: "15:00", t2: "16:30", title: "入境、領行李", note: "不排緊湊", type: "move" },
-        { t: "16:30", t2: "17:30", title: "JR 快速 Airport 至札幌站，轉地鐵到すすきの", note: "JR 約 40 分到札幌站，轉地鐵南北線（往真駒內）2 站到すすきの，2 號出口步行約 8 分到飯店（狸小路 7 丁目旁）。札幌站走到飯店約 1.5 公里，拖行李走雪地太累；3 人也可以在札幌站搭計程車，約 10 分鐘。JR 自由席參考 ¥1,200，以實際票價為準", type: "move", place: "station" },
-        { t: "17:30", t2: "18:10", title: "GRANBELL HOTEL TANUKI, SAPPORO Check-in", note: "先放行李、休息", type: "stay", place: "granbell" },
-        { t: "18:10", t2: "19:00", title: "UNIQLO 札幌三越店（本館 10 樓）", note: "大通地區，通常至 20:00；先買 HEATTECH／手套／襪子。若入境延遲，可改在 12/18 去", type: "shop", map: "ユニクロ 札幌三越店" },
-        { t: "19:00", t2: "19:15", title: "ぽたぽたいちご 本店：草莓大福", note: "從三越步行至 moyuk SAPPORO 的 OMOTASE-HONPO，買草莓大福；官網營業至 21:00。含移動與購買，若排隊較久就留到小樽店", type: "food", place: "potapota" },
+        { t: "15:00", t2: "16:00", title: "入境、領行李", note: "不排緊湊", type: "move" },
+        { t: "16:00", t2: "16:30", title: "UNIQLO 新千歲機場店（國內線 2F）", note: "國內線航廈 2F、安檢前，平日 9:00–19:00；JR 車站就在國內線航廈地下，本來就要走過去，順路。一人顧行李，買 HEATTECH、手套、襪子、毛帽，買完直接穿上。入境拖到 16:45 以後就略過，12/18 到三越 UNIQLO（本館 10 樓，至 20:00）補", type: "shop", map: "ユニクロ 新千歳空港店", links: [{ t: "機場官方店舖資訊", u: "https://www.hokkaido-airports.com/zh-CHT/new-chitose/spend/shop/242/" }] },
+        { t: "16:40", t2: "17:50", title: "JR 快速 Airport 至札幌站，轉地鐵到すすきの", note: "JR 約 40 分到札幌站，轉地鐵南北線（往真駒內）2 站到すすきの，2 號出口步行約 8 分到飯店（狸小路 7 丁目旁）。札幌站走到飯店約 1.5 公里，拖行李走雪地太累；3 人也可以在札幌站搭計程車，約 10 分鐘。JR 自由席參考 ¥1,200，以實際票價為準", type: "move", place: "station" },
+        { t: "17:50", t2: "18:00", title: "GRANBELL HOTEL TANUKI, SAPPORO Check-in", note: "放下行李就出門，19:00 前要趕到靴店", type: "stay", place: "granbell" },
+        { t: "18:10", t2: "18:55", title: "名取川靴店：買雪靴", note: "狸小路 2 丁目（南3条西2丁目11），從飯店沿狸小路走約 10 分鐘；19:00 關門、不定休。挑鞋底防滑紋明顯、防水的款式，穿厚襪試穿，另外結帳不辦免稅。18:20 以後才出飯店就改成晚餐後去 ABC-MART 札幌店（狸小路 3 丁目，至 21:30）或 MEGA 唐吉（24 小時）", type: "shop", place: "natorigawa" },
+        { t: "19:00", t2: "19:15", title: "ぽたぽたいちご 本店：草莓大福", note: "從名取川靴店步行約 2 分鐘到 moyuk SAPPORO 的 OMOTASE-HONPO，買草莓大福；官網營業至 21:00。含移動與購買，若排隊較久就留到小樽店", type: "food", place: "potapota" },
         { t: "19:15", t2: "19:30", title: "步行前往大黑屋札幌2號店", note: "從狸小路往薄野，預留雪地步行與入店時間", type: "move" },
         { t: "19:30", t2: "20:50", title: "旭川成吉思汗 大黒屋 札幌2號店", note: "薄野附近，19:30 已訂位", type: "food", place: "daikokuya" },
         { t: "20:50", t2: "21:00", title: "步行前往 NORBESA", note: "往南3条西5丁目，預留雪地步行與上樓時間；累了可直接回飯店", type: "move" },
@@ -342,7 +347,7 @@ window.TRIP = {
         { t: "21:45", t2: "22:10", title: "#C-pla 狸小路4丁目店（可選）", note: "從 NORBESA 步行到狸小路；兩層樓、官方列 1,063 個扭蛋箱位，營業至 23:00", type: "shop", place: "cpla" },
         { t: "22:10", t2: "後", title: "TAITO 夾娃娃／唐吉訶德，依體力擇一", note: "狸小路 4 丁目 TAITO 至 24:00、MEGA 唐吉本店 24 小時；第一天購物不必買太多。想回飯店前逛小型超市，需在 23:00 前完成購物", type: "shop", place: "taito", links: [{ t: "唐吉本店資訊", u: "https://www.donki.com/store/shop_detail.php?shop_id=555" }, { t: "飯店附近超市", u: "https://www.aeon-hokkaido.jp/mybasket/shop/minami2nishi8/" }] }
       ],
-      notes: ["大黑屋札幌2號店地址「南5条西5丁目1-2 メイプル通りビル2F」。", "草莓大福排在晚餐前購買；若航班延誤或店內排隊，優先趕上 19:30 大黑屋訂位，12/19 小樽堺町通店可作備案。", "飯後購物全為可選，依體力挑 2–3 站即可。COCONO B2 ダイイチ超市 21:00 關店，第一晚不趕；飯店附近まいばすけっと南2条西8丁目店至 23:00。", "購物店家與營業時間於 2026/11/19 核對官方資料，臨時異動與商品庫存以店家公告／現場為準。"]
+      notes: ["大黑屋札幌2號店地址「南5条西5丁目1-2 メイプル通りビル2F」。", "草莓大福排在晚餐前購買；若航班延誤或店內排隊，優先趕上 19:30 大黑屋訂位，12/19 小樽堺町通店可作備案。", "雪靴備案：來不及在 19:00 前到名取川靴店，就晚餐後去 ABC-MART 札幌店（南2条西3丁目，狸小路 3 丁目，週四 11:00–21:30），或 MEGA 唐吉狸小路本店（24 小時，最便宜）。第二天整天走路，盡量第一晚就買好。", "飯後購物全為可選，依體力挑 2–3 站即可。COCONO B2 ダイイチ超市 21:00 關店，第一晚不趕；飯店附近まいばすけっと南2条西8丁目店至 23:00。", "購物店家與營業時間於 2026/11/19 核對官方資料，臨時異動與商品庫存以店家公告／現場為準。"]
     },
     {
       n: 2, date: "2026-12-18", md: "12.18", dow: "FRI", dowZh: "五",
@@ -549,8 +554,9 @@ window.TRIP = {
 
   /* ---------------------------------------------------------------------- */
   shopping: [
-    { where: "UNIQLO 札幌三越店（本館 10 樓）", when: "12/17 傍晚", what: "保暖衣、HEATTECH、襪子等；若航班晚點改 12/18" },
-    { where: "ぽたぽたいちご 本店（moyuk SAPPORO）", when: "12/17 19:00", what: "草莓大福；官網營業時間 10:00–21:00，排在 UNIQLO 後、大黑屋晚餐前" },
+    { where: "UNIQLO 新千歲機場店（國內線 2F）", when: "12/17 入境後", what: "HEATTECH、手套、襪子、毛帽，買完直接穿上；9:00–19:00。尺寸不齊或入境太晚，12/18 到 UNIQLO 札幌三越店（本館 10 樓，至 20:00）補" },
+    { where: "名取川靴店（狸小路 2 丁目）", when: "12/17 18:10", what: "雪靴；10:00–19:00、不定休。挑鞋底防滑紋明顯、防水的款式，在日本就要穿，另外結帳不辦免稅。來不及就晚餐後去 ABC-MART 札幌店（狸小路 3 丁目，至 21:30）或 MEGA 唐吉（24 小時）", place: "natorigawa" },
+    { where: "ぽたぽたいちご 本店（moyuk SAPPORO）", when: "12/17 19:00", what: "草莓大福；官網營業時間 10:00–21:00，排在買雪靴後、大黑屋晚餐前" },
     { where: "駿河屋 NORBESA 3F／萬代扭蛋 1F", when: "12/17 21:00，可選", what: "公仔、動漫周邊、新品／二手玩具；1F 扭蛋合計 640 面。11:00–23:00，遊戲／卡牌／組裝模型等區域 22:00 先關", place: "surugaya" },
     { where: "#C-pla 狸小路4丁目店", when: "12/17 21:45，可選", what: "兩層樓，官方列 1,063 個扭蛋箱位；10:00–23:00", place: "cpla" },
     { where: "TAITO STATION 狸小路4丁目店", when: "12/17 22:10 後，擇一", what: "夾娃娃、動漫景品、拍貼；10:00–24:00，與唐吉依體力擇一", place: "taito" },
@@ -624,7 +630,7 @@ window.TRIP = {
       cts: { ll: [42.788, 141.681], label: "新千歲機場" },
       station: { ll: [43.06866, 141.35079], label: "札幌站" },
       granbell: { ll: [43.05609, 141.34582], label: "飯店" },
-      uniqlo: { ll: [43.05957, 141.35306], label: "三越 UNIQLO", name: "札幌三越 UNIQLO（本館 10F）", kind: "shop", map: "ユニクロ 札幌三越店" },
+      natorigawa: { ll: [43.05745, 141.35579], label: "雪靴" },
       potapota: { ll: [43.05763, 141.35353], label: "草莓大福" },
       daikokuya: { ll: [43.0541, 141.351], label: "大黑屋" },
       surugaya: { ll: [43.05608, 141.35098], label: "駿河屋" },
