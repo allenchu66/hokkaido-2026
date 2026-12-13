@@ -169,10 +169,10 @@ window.TRIP = {
     shiroi: { name: "白色戀人公園", zh: "Shiroi Koibito Park", kind: "spot", img: "shiroi", when: "12/21（一）14:20–17:10",
       note: "付費區最晚入場 16:30；白色戀人霜淇淋。2026 聖誕燈飾官方點燈 16:00–19:00。", map: "白い恋人パーク",
       links: [{ t: "2026 點燈資訊", u: "https://www.shiroikoibitopark.jp/illumination/" }] },
-    hachikyo: { name: "海味 はちきょう 本店", zh: "海鮮居酒屋・鮭魚卵飯「つっこ飯」", kind: "food", img: "ikura", sample: true,
-      when: "12/21（一）19:00–20:30（暫排）", status: "尚未開放訂位", statusTone: "warn", flag: "hachikyo-book",
-      note: "南3条西3丁目 1F，すすきの站步行約 1 分鐘，就在狸小路 3 丁目旁。Tabelog 3.67、居酒屋百名店 2025，全席禁菸。週一至週六 18:00–24:00（最後點餐 23:00），年末年始公休。可線上或電話訂位（050-5456-1219），超過預約時間 15 分鐘未到會被取消。Google 地圖的「預訂」（Toreta）只開放約 30 天內的日期：11/19 查看時最晚只能選到 12/18，預計 11/22 前後才能訂 12/21。",
-      map: "海味はちきょう 本店 札幌市中央区南3条西3丁目", links: [{ t: "Tabelog（訂位）", u: "https://tabelog.com/hokkaido/A0101/A010103/1003784/" }] },
+    hachikyo: { name: "海味 はちきょう 別亭おふくろ", zh: "海鮮居酒屋・鮭魚卵飯「つっこ飯」", kind: "food", img: "ikura", sample: true,
+      when: "12/21（一）19:00–20:30", status: "已訂位", statusTone: "ok",
+      note: "12/21 19:00 已訂位，3 位大人，只訂座位、沒選套餐。本店當天客滿，改訂同系列的別亭おふくろ，招牌鮭魚卵飯「つっこ飯」一樣有。南3条西3丁目 TM-24 ビル 2F，すすきの站步行約 1 分鐘，就在狸小路 3 丁目旁；同棟 1F 是別亭おやじ，別走錯。用餐限時 1 小時 30 分到 1 小時 45 分。沒聯絡超過預約時間 10 分鐘，座位會先給候位客人；會遲到或要更改請打 011-281-0296。",
+      map: "海味はちきょう 別亭おふくろ", links: [{ t: "官方訂位頁", u: "https://yoyaku.toreta.in/hachikyo-ofukuro/" }, { t: "官網", u: "https://hachikyo.com/shop/ofukuro" }] },
 
     nixe: { name: "登別尼克斯海洋公園", zh: "Noboribetsu Marine Park Nixe", kind: "spot", img: "nixe", note: "JR 登別站步行約 5 分鐘。12/22 入園時辦理行李直送第一滝本館，每件 ¥1,200；園區寄存每件 ¥500 作備案。",
       map: "登別マリンパークニクス", links: [{ t: "官方冬季表演時刻", u: "https://nixe-aqua.com/attractions/winter/" }, { t: "官方行李配送／寄存資訊", u: "https://nixe-aqua.com/guide/" }] },
@@ -455,7 +455,7 @@ window.TRIP = {
         { t: "16:00", t2: "17:10", title: "白色戀人公園 2026 聖誕燈飾", note: "官方點燈 16:00–19:00；先日景後夜景", type: "spot" },
         { t: "17:10", t2: "18:00", title: "宮之澤 → 大通", note: "東西線回市中心，先買伴手禮再吃晚餐", type: "move" },
         { t: "18:00", t2: "19:00", title: "伴手禮採購、前往晚餐", note: "大通百貨地下街或狸小路，買六花亭、ROYCE'、札幌農學校餅乾等。需要時先回飯店放重物，預留步行到薄野的時間；藥妝留飯後", type: "shop" },
-        { t: "19:00", t2: "20:30", title: "晚餐：海味 はちきょう 本店（暫排）", note: "3 位大人，網路訂位約 11/22 前後才開放 12/21（只開放約 30 天內），開放後盡快訂。從大通走 Pole Town 地下街到すすきの站一帶約 5 分鐘，店在南3条西3丁目；名物是鮭魚卵飯「つっこ飯」，全席禁菸。超過預約時間 15 分鐘會被取消", type: "food", place: "hachikyo", flag: "hachikyo-book" },
+        { t: "19:00", t2: "20:30", title: "晚餐：海味 はちきょう 別亭おふくろ", note: "19:00 已訂位，3 位大人。從大通走 Pole Town 地下街到すすきの站一帶約 5 分鐘，店在南3条西3丁目 TM-24 ビル 2F（1F 是別亭おやじ）；名物是鮭魚卵飯「つっこ飯」。用餐限時約 1.5 小時；沒聯絡遲到 10 分鐘座位會先給候位客人，會遲到請打 011-281-0296", type: "food", place: "hachikyo" },
         { t: "20:30", t2: "後", title: "狸小路藥妝採購、回飯店", note: "依體力及各分店營業時間採購，伴手禮已優先安排在飯前", type: "shop", place: "tanuki" }
       ],
       notes: ["場外市場與 Tokuichi 都吃很飽，可把 Tokuichi 改為 09:15 提前排隊／吃拉麵，帝王蟹之後再吃，依排隊與個人食量彈性調整。",
@@ -574,7 +574,6 @@ window.TRIP = {
 
   /* 出發前需完成事項（Notion 待辦，皆尚未勾選） */
   checklist: [
-    { id: "hachikyo-book", text: "11/22 前後上 Google 地圖「預訂」（Toreta）訂 12/21 19:00 はちきょう本店 3 位；網路只開放約 30 天內的日期，開放後盡快訂", link: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("海味はちきょう 本店"), linkText: "Google 地圖" },
     { id: "dinner-1219", text: "決定 12/19 小樽回札幌後的晚餐（目前未定，可視體力吃壽司或拉麵）" },
     { id: "seat", text: "48 小時前選座位" },
     { id: "yen", text: "領日幣" },
@@ -584,6 +583,7 @@ window.TRIP = {
     { id: "daikokuya", done: true, text: "確認 12/17 19:30 大黑屋札幌2號店訂位", link: "https://yoyaku.toreta.in/daikokuya-sapporo2go", linkText: "官方預約頁" },
     { id: "sama", done: true, text: "確認 12/18 11:30 Soup Curry SAMA 大通店是否已訂位" },
     { id: "kplace-confirmed", done: true, text: "已確認 12/18 18:15–20:15 德壽 K-place 燒肉訂位", link: "https://www.tokuju.com/shop/k-place/", linkText: "餐廳官網" },
+    { id: "hachikyo-book", done: true, text: "已訂 12/21 19:00 はちきょう 別亭おふくろ 3 位（本店當天客滿）", link: "https://yoyaku.toreta.in/hachikyo-ofukuro/", linkText: "官方訂位頁" },
     { id: "crab", done: true, text: "確認 12/21 場外市場帝王蟹店家（根室杉山水產 UME堂）", link: "https://maps.app.goo.gl/PvbUW3zJbGQ2npHG7", linkText: "地圖" },
     { id: "ma108", text: "核對 12/20 頭大佛公車真 108 冬季班表、藻岩山纜車天候", link: "https://transfer.navitime.biz/chuo-bus/pc/map/Top", linkText: "中央巴士查詢" },
     { id: "nobori-delivery-prep", text: "12/22 已選尼克斯直送第一滝本館：準備住宿確認資料、另裝隨身物品與下午用品", link: "https://nixe-aqua.com/guide/", linkText: "配送／寄存資訊" },
@@ -597,6 +597,7 @@ window.TRIP = {
     { t: "徳寿 K-place 官網", u: "https://www.tokuju.com/shop/k-place/" },
     { t: "德壽 K-place 預約", u: "https://yoyaku.toreta.in/k-place/" },
     { t: "大黑屋札幌2號店官方預約", u: "https://yoyaku.toreta.in/daikokuya-sapporo2go" },
+    { t: "はちきょう 別亭おふくろ 官方預約", u: "https://yoyaku.toreta.in/hachikyo-ofukuro/" },
     { t: "CAFE' BAAL 營業資訊（週一公休）", u: "https://tabelog.com/tw/hokkaido/A0106/A010601/1052877/" },
     { t: "NOUILLES JAPONAISE とくいち 店家資訊（不接受訂位）", u: "https://tabelog.com/hokkaido/A0101/A010105/1073732/" },
     { t: "nana's green tea 札幌PARCO店", u: "https://sapporo.parco.jp/shop/detail/?cd=007628" },
@@ -661,7 +662,7 @@ window.TRIP = {
       jingu: { ll: [43.0548, 141.3083], label: "北海道神宮" },
       jinguchaya: { ll: [43.056, 141.3092], label: "神宮茶屋" },
       shiroi: { ll: [43.08869, 141.27168], label: "白色戀人公園" },
-      hachikyo: { ll: [43.0566, 141.3548], label: "はちきょう" },
+      hachikyo: { ll: [43.05646, 141.35389], label: "はちきょう" },
       noboribetsuSt: { ll: [42.45201, 141.1808], label: "登別站", name: "JR 登別站", kind: "spot", map: "登別駅" },
       nixe: { ll: [42.45506, 141.18276], label: "尼克斯" },
       onsen: { ll: [42.4928, 141.1462], label: "登別溫泉" },
