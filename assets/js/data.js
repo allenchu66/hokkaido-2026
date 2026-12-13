@@ -576,8 +576,8 @@ window.TRIP = {
   checklist: [
     { id: "dinner-1219", text: "決定 12/19 小樽回札幌後的晚餐（目前未定，可視體力吃壽司或拉麵）" },
     { id: "seat", text: "48 小時前選座位" },
-    { id: "yen", text: "領日幣" },
-    { id: "insurance", text: "旅平險" },
+    { id: "yen", done: true, text: "領日幣" },
+    { id: "insurance", done: true, text: "旅平險" },
     { id: "taxfree", text: "看懂 11/1 起的退稅新制：結帳先付含稅價，12/23 托運行李前到機場海關機台刷護照，確認後店家才退稅；在日本要吃要用的另外結帳", link: "#taxfree", linkText: "退稅教學" },
     { id: "suica", text: "西瓜卡" },
     { id: "daikokuya", done: true, text: "確認 12/17 19:30 大黑屋札幌2號店訂位", link: "https://yoyaku.toreta.in/daikokuya-sapporo2go", linkText: "官方預約頁" },
