@@ -145,6 +145,10 @@ window.TRIP = {
     otaruCanal: { name: "小樽運河", zh: "Otaru Canal", kind: "spot", img: "otaru-canal", note: "傍晚 18:00–18:40 看運河夜間點燈（依當年度活動與天氣）。", map: "小樽運河" },
     sakaimachi: { name: "堺町通", zh: "Sakaimachi Street", kind: "spot", img: "sakaimachi", map: "堺町通り 小樽" },
     musicbox: { name: "小樽音樂盒堂", zh: "Otaru Music Box Museum", kind: "spot", img: "musicbox", note: "同一帶還有北一硝子（玻璃小物）。角色商品店「夢之音」已搬入本館 3F，可在原本參觀時順逛。本館 09:00–18:00，2F／3F 提前於 17:45 關閉。", map: "小樽オルゴール堂 本館", links: [{ t: "官方店舖／夢之音搬遷資訊", u: "https://www.otaru-orgel.co.jp/shop" }] },
+    chiikawa: { name: "ちいかわもぐもぐ本舗 小樽店", zh: "吉伊卡哇・小樽限定商品", kind: "shop",
+      when: "12/19（六）13:00–13:30・9:30–17:30", status: "需數位票", statusTone: "warn", flag: "chiikawa-ticket",
+      note: "堺町6-1，堺町通上、LeTAO 和音樂盒堂之前。12/5 起週六、週日、國定假日要先在 LINE「ちいかわもぐもぐ本舗」拿數位票才能進店：前一晚 20:00 開放隔天的票，先搶先贏、發完為止，沒有位置限制，在札幌也能搶。每人一張、一天只能進店一次；有票只保證能進店，不保證買得到想要的商品。票若有指定入店時段，以票上時間為準，跟前後逛街順序對調即可。旁邊的ちいかわベビーカステラ（雞蛋糕）每天都要另一張票，同一個 LINE、一樣前一晚 20:00 開搶。",
+      map: "ちいかわもぐもぐ本舗 小樽店", links: [{ t: "加 LINE 好友", u: "https://lin.ee/Di0FUyj" }, { t: "官方入店公告", u: "https://www.chiikawamogumogu.jp/2026/11/27/post-2850/" }, { t: "官方店舖資訊", u: "https://www.chiikawamogumogu.jp/stores/otaru/" }] },
     letao: { name: "LeTAO 小樽洋菓子舖", zh: "起司蛋糕・下午茶", kind: "food", img: "letao",
       when: "12/19（六）午後", status: "現場購買", statusTone: "calm", note: "LeTAO 下午茶／起司蛋糕、買小樽伴手禮。", map: "小樽洋菓子舗ルタオ 本店" },
     potapotaOtaru: { name: "ぽたぽたいちご 小樽堺町通り店", zh: "草莓大福・小樽備選", kind: "food",
@@ -381,6 +385,7 @@ window.TRIP = {
         { t: "17:00", t2: "17:30", title: "大通商圈、聖誕市集／白色燈樹節、札幌電視塔", note: "含步行到大通公園；市集 2026/11/20–12/25，11:00–21:00。看燈飾、電視塔外觀，購物若延遲就縮短停留；17:30 準時往札幌站", type: "spot", place: "xmas" },
         { t: "17:30", t2: "18:05", title: "地鐵到札幌站、前往 K-place", note: "預計 18:05 抵達カメイ札幌駅前ビル10F，預留訂位前 10 分鐘", type: "move" },
         { t: "18:15", t2: "20:15", title: "焼肉 徳寿 K-place", note: "18:15 已確認訂位，用餐至 20:15。JR 札幌站附近「カメイ札幌駅前ビル10F」", type: "food", place: "kplace" },
+        { t: "20:00", title: "LINE 搶明天的吉伊卡哇小樽店數位票", note: "燒肉吃到一半，19:55 設鬧鐘；三人都打開 LINE「ちいかわもぐもぐ本舗」，20:00 一開放就搶 12/19（六）小樽店的入店票。先搶先贏、發完為止，每人一張；一個帳號能不能拿三張公告沒寫，三人各自搶，多拿的票可在系統裡自行取消。想吃ちいかわベビーカステラ要另外搶一張", type: "shop", warn: "準時 20:00", flag: "chiikawa-ticket", links: [{ t: "加 LINE 好友", u: "https://lin.ee/Di0FUyj" }, { t: "官方入店公告", u: "https://www.chiikawamogumogu.jp/2026/11/27/post-2850/" }] },
         { t: "20:15", t2: "20:45", title: "札幌站 → 薄野，前往夜芭菲", note: "地鐵南北線到すすきの，步行前往 PaL；預留出店與雪地步行時間", type: "move" },
         { t: "20:45", t2: "21:45", title: "Parfaiteria PaL 札幌夜芭菲", note: "薄野、南4条西2丁目；18:00 開門；不接受一般訂位，現場排隊，結束時間依候位狀況調整", type: "food", place: "pal" },
         { t: "21:45", t2: "後", title: "回狸小路飯店", note: "自由休息", type: "stay" }
@@ -389,21 +394,23 @@ window.TRIP = {
     },
     {
       n: 3, date: "2026-12-19", md: "12.19", dow: "SAT", dowZh: "六",
-      title: "小樽一日遊", sub: "運河・堺町通・LeTAO・天狗山夕陽",
-      focus: "11:30 CAFE' BAAL、運河、堺町通、LeTAO、天狗山夕陽及運河夜景",
+      title: "小樽一日遊", sub: "運河・堺町通・吉伊卡哇・LeTAO・天狗山夕陽",
+      focus: "11:30 CAFE' BAAL、運河、堺町通、吉伊卡哇もぐもぐ本舗（需數位票）、LeTAO、天狗山夕陽及運河夜景",
       cover: "otaru-canal",
       route: [
         { at: "granbell", area: "札幌" }, { at: "station", by: "subway", pass: true }, { at: "takinami", by: "train", area: "小樽" }, { at: "baal", by: "walk" },
-        { at: "otaruCanal", by: "walk" }, { at: "sakaimachi", by: "walk" }, { at: "letao", by: "walk" }, { at: "musicbox", by: "walk" },
+        { at: "otaruCanal", by: "walk" }, { at: "sakaimachi", by: "walk" }, { at: "chiikawa", by: "walk" }, { at: "letao", by: "walk" }, { at: "musicbox", by: "walk" },
         { at: "minamiOtaru", by: "walk", pass: true }, { at: "otaruSt", by: "train", pass: true }, { at: "tengu", by: "bus" }, { at: "otaruCanal", by: "bus" },
         { at: "otaruSt", by: "walk", pass: true }, { at: "station", by: "train", pass: true }, { at: "granbell", by: "subway" }
       ],
-      spots: ["takinami", "baal", "otaruCanal", "sakaimachi", "musicbox", "letao", "potapotaOtaru", "tengu"],
+      spots: ["takinami", "baal", "otaruCanal", "sakaimachi", "chiikawa", "musicbox", "letao", "potapotaOtaru", "tengu"],
       timeline: [
         { t: "09:30", title: "飯店出發", note: "薄野搭南北線到札幌，轉 JR 快速 Airport 或普通車到小樽", type: "move" },
         { t: "10:30", t2: "11:15", title: "三角市場、小樽街區散步（滝波食堂可選）", note: "如果有時間有胃，可到三角市場的滝波食堂吃海鮮丼；不接受預約，需現場登記候位。若候位或用餐會影響 BAAL 就略過，11:15 左右前往 CAFE' BAAL 等候開門", type: "spot", place: "takinami" },
         { t: "11:30", t2: "12:30", title: "CAFE' BAAL 牛排飯", note: "11:30 開門；午間營業至 14:30，不接受預約，現場候位", type: "food", place: "baal" },
-        { t: "12:30", t2: "14:10", title: "小樽運河、堺町通、北一硝子、音樂盒堂、LeTAO", note: "LeTAO 下午茶／起司蛋糕、買小樽伴手禮。音樂盒堂本館 3F 可順逛已搬入的角色商品店「夢之音」（3F 至 17:45）。可選：ぽたぽたいちご 小樽堺町通り店（堺町2-17，11:00–17:00），第一天沒買到或想再吃草莓大福就順路買；若午餐候位較久，縮短逛街時間", type: "spot", place: "sakaimachi", links: [{ t: "草莓大福店舖資訊", u: "https://www.potapota15.com/" }, { t: "夢之音搬遷／音樂盒堂資訊", u: "https://www.otaru-orgel.co.jp/shop" }] },
+        { t: "12:30", t2: "13:00", title: "小樽運河、堺町通", note: "從 BAAL 走到運河拍照，再進堺町通往吉伊卡哇店的方向逛", type: "spot", place: "otaruCanal" },
+        { t: "13:00", t2: "13:30", title: "ちいかわもぐもぐ本舗 小樽店", note: "堺町6-1；出示前一晚在 LINE 搶到的數位票，一人一張。票若指定別的入店時段，就跟北一硝子、LeTAO 的順序對調", type: "shop", place: "chiikawa" },
+        { t: "13:30", t2: "14:10", title: "北一硝子、音樂盒堂、LeTAO", note: "LeTAO 下午茶／起司蛋糕、買小樽伴手禮。音樂盒堂本館 3F 可順逛已搬入的角色商品店「夢之音」（3F 至 17:45）。可選：ぽたぽたいちご 小樽堺町通り店（堺町2-17，11:00–17:00），第一天沒買到或想再吃草莓大福就順路買；若午餐候位較久，縮短逛街時間", type: "spot", place: "sakaimachi", links: [{ t: "草莓大福店舖資訊", u: "https://www.potapota15.com/" }, { t: "夢之音搬遷／音樂盒堂資訊", u: "https://www.otaru-orgel.co.jp/shop" }] },
         { t: "約 14:25", title: "南小樽 → 小樽", note: "原計畫 JR 搭 1 站；若時間趕改計程車或縮短商店時間", type: "move" },
         { t: "14:50", t2: "15:30", title: "小樽站 → 天狗山", note: "中央巴士 9 號，冬季班次另查", type: "move" },
         { t: "15:30", t2: "16:50", title: "天狗山纜車、夕陽及夜景", note: "日落約 16:04，纜車遇風雪可能停駛", type: "spot", place: "tengu" },
@@ -411,7 +418,7 @@ window.TRIP = {
         { t: "18:00", t2: "18:40", title: "小樽運河夜間藍色點燈", note: "依當年度活動資訊與天氣", type: "spot", place: "otaruCanal" },
         { t: "19:00", t2: "後", title: "JR 回札幌＋晚餐", note: "晚餐待定，視體力安排壽司或拉麵", type: "food", flag: "dinner-1219" }
       ],
-      notes: ["CAFE' BAAL 週二至週日 11:30–14:30、17:30–21:00，週一公休；午餐調整至 11:30，14:50 前往天狗山的安排不變。", "ぽたぽたいちご 小樽堺町通り店為草莓大福備選，官網營業時間 11:00–17:00；有空、有胃再買，安排在上天狗山前，保留原本的 LeTAO 與天狗山行程。"]
+      notes: ["CAFE' BAAL 週二至週日 11:30–14:30、17:30–21:00，週一公休；午餐調整至 11:30，14:50 前往天狗山的安排不變。", "ぽたぽたいちご 小樽堺町通り店為草莓大福備選，官網營業時間 11:00–17:00；有空、有胃再買，安排在上天狗山前，保留原本的 LeTAO 與天狗山行程。", "吉伊卡哇もぐもぐ本舗 12/19 是週六，要有前一晚 20:00 在 LINE 搶到的數位票才能進店；沒搶到就跳過，多留時間給 LeTAO 和音樂盒堂。平日（國定假日除外）可直接進店，但這趟只有週六去小樽。"]
     },
     {
       n: 4, date: "2026-12-20", md: "12.20", dow: "SUN", dowZh: "日",
@@ -575,6 +582,7 @@ window.TRIP = {
     { where: "Parfaiteria PaL（薄野）", when: "12/18 20:45", what: "札幌夜芭菲，季節限定，不能預約；燒肉後預留交通與排隊時間" },
     { where: "LeTAO／北一硝子周邊", when: "12/19 小樽", what: "起司蛋糕、餅乾、玻璃小物" },
     { where: "夢之音・小樽音樂盒堂本館3F", when: "12/19 午後順逛", what: "角色商品店已搬入音樂盒堂本館，跟原本行程一起看；本館 09:00–18:00，2F／3F 至 17:45", place: "musicbox" },
+    { where: "ちいかわもぐもぐ本舗 小樽店", when: "12/19 13:00", what: "吉伊卡哇小樽限定商品；週六要先在 LINE 搶數位票（12/18 20:00 開放），一人一張；9:30–17:30", place: "chiikawa" },
     { where: "ぽたぽたいちご 小樽堺町通り店（備選）", when: "12/19 午後，可選", what: "堺町2-17，11:00–17:00；逛堺町通時順路買草莓大福，不延後前往天狗山" },
     { where: "狸小路藥妝店（4–5 丁目比價）", when: "12/20 或 12/21 晚上", what: "網友最常推：大國藥妝（感冒藥、胃藥、合利他命等藥品常最便宜）、札幌藥妝サツドラ（北海道限定商品）、松本清與 SUNDRUG（保養、彩妝）、MEGA 唐吉（24 小時）。各家都有優惠券，同一商品用手機比稅後價。11/1 起退稅改為出境時才退，藥妝拆封用掉就不能退（見下方退稅教學）", place: "tanuki" },
     { where: "ダイイチ COCONO SUSUKINO B2", when: "12/20 花丸飯後，可選", what: "生鮮、熟食超市 10:00–21:00；時間太晚就略過。未公布固定降價時段，折扣與剩餘品項依當天", place: "daiichi" },
@@ -586,6 +594,7 @@ window.TRIP = {
   /* 出發前需完成事項（Notion 待辦，皆尚未勾選） */
   checklist: [
     { id: "dinner-1219", text: "決定 12/19 小樽回札幌後的晚餐（目前未定，可視體力吃壽司或拉麵）" },
+    { id: "chiikawa-ticket", text: "三人都先加 LINE「ちいかわもぐもぐ本舗」好友；12/18 20:00 準時搶 12/19（六）小樽店入店數位票，一人一張、先搶先贏", link: "https://lin.ee/Di0FUyj", linkText: "加 LINE 好友" },
     { id: "seat", text: "48 小時前選座位" },
     { id: "yen", done: true, text: "領日幣" },
     { id: "insurance", done: true, text: "旅平險" },
@@ -660,6 +669,7 @@ window.TRIP = {
       sakaimachi: { ll: [43.19435, 141.00607], label: "堺町通" },
       letao: { ll: [43.19131, 141.00744], label: "LeTAO" },
       musicbox: { ll: [43.19058, 141.00779], label: "音樂盒堂" },
+      chiikawa: { ll: [43.19274, 141.00684], label: "吉伊卡哇" },
       tengu: { ll: [43.17794, 140.97516], label: "天狗山纜車" },
       makomanai: { ll: [42.99117, 141.35843], label: "真駒內站", name: "地鐵真駒內站（轉真 108 巴士）", kind: "spot", map: "真駒内駅" },
       moai: { ll: [42.9227, 141.3655], label: "摩艾石像" },
