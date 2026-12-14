@@ -186,6 +186,10 @@ window.TRIP = {
       note: "12/21 19:00 已訂位，3 位大人，只訂座位、沒選套餐。本店當天客滿，改訂同系列的別亭おふくろ，招牌鮭魚卵飯「つっこ飯」一樣有。南3条西3丁目 TM-24 ビル 2F，すすきの站步行約 1 分鐘，就在狸小路 3 丁目旁；同棟 1F 是別亭おやじ，別走錯。用餐限時 1 小時 30 分到 1 小時 45 分。沒聯絡超過預約時間 10 分鐘，座位會先給候位客人；會遲到或要更改請打 011-281-0296。",
       map: "海味はちきょう 別亭おふくろ", links: [{ t: "官方訂位頁", u: "https://yoyaku.toreta.in/hachikyo-ofukuro/" }, { t: "官網", u: "https://hachikyo.com/shop/ofukuro" }] },
 
+    motsu603: { name: "博多餃子舎603 札幌駅前店", zh: "博多牛腸鍋・一口餃子", kind: "food",
+      when: "12/19（六）20:00–22:00", status: "等店家確認", statusTone: "warn", flag: "dinner-1219",
+      note: "12/19 20:00 已在 HOT PEPPER 送出訂位申請，3 位大人，只訂座位、沒選套餐。目前是「リクエスト中」，要等店家回覆才算訂好，結果會寄到註冊的 email，也可在 HOT PEPPER「予約の確認」查看。北4条西2丁目 札幌TRビル 2F，札幌站南口步行約 2 分鐘（Bic Camera 對面、1F 有 7-Eleven 的那棟）。週六 13:00–翌 1:00；店家要求用餐 2 小時。Google 地圖中文名寫「豬腸鍋」，其實是國產和牛腸，有鹽味、味噌、辣味噌可選，1 人份約 ¥1,400–1,650；招牌一口餃子 7 個約 ¥350–380，價格以現場為準。網路取消只到 12/18（五）17:00，之後要更改或取消請打 011-596-8484。",
+      map: "博多餃子舎603 札幌駅前店", links: [{ t: "HOT PEPPER 店家頁", u: "https://www.hotpepper.jp/strJ000957895/" }, { t: "官網菜單", u: "https://gyoza.fuhdo.jp/menu/" }] },
     nixe: { name: "登別尼克斯海洋公園", zh: "Noboribetsu Marine Park Nixe", kind: "spot", img: "nixe", note: "JR 登別站步行約 5 分鐘。12/22 入園時辦理行李直送第一滝本館，每件 ¥1,200；園區寄存每件 ¥500 作備案。",
       map: "登別マリンパークニクス", links: [{ t: "官方冬季表演時刻", u: "https://nixe-aqua.com/attractions/winter/" }, { t: "官方行李配送／寄存資訊", u: "https://nixe-aqua.com/guide/" }] },
     penguin: { name: "企鵝散步", zh: "11:00 首選／14:15 備案", kind: "spot", img: "penguin", sample: true, sampleText: "企鵝散步示意",
@@ -395,15 +399,15 @@ window.TRIP = {
     {
       n: 3, date: "2026-12-19", md: "12.19", dow: "SAT", dowZh: "六",
       title: "小樽一日遊", sub: "運河・堺町通・吉伊卡哇・LeTAO・天狗山夕陽",
-      focus: "11:30 CAFE' BAAL、運河、堺町通、吉伊卡哇もぐもぐ本舗（需數位票）、LeTAO、天狗山夕陽及運河夜景",
+      focus: "11:30 CAFE' BAAL、運河、堺町通、吉伊卡哇もぐもぐ本舗（需數位票）、LeTAO、天狗山夕陽及運河夜景、晚餐札幌站前博多餃子舎603 もつ鍋",
       cover: "otaru-canal",
       route: [
         { at: "granbell", area: "札幌" }, { at: "station", by: "subway", pass: true }, { at: "takinami", by: "train", area: "小樽" }, { at: "baal", by: "walk" },
         { at: "otaruCanal", by: "walk" }, { at: "sakaimachi", by: "walk" }, { at: "chiikawa", by: "walk" }, { at: "letao", by: "walk" }, { at: "musicbox", by: "walk" },
         { at: "minamiOtaru", by: "walk", pass: true }, { at: "otaruSt", by: "train", pass: true }, { at: "tengu", by: "bus" }, { at: "otaruCanal", by: "bus" },
-        { at: "otaruSt", by: "walk", pass: true }, { at: "station", by: "train", pass: true }, { at: "granbell", by: "subway" }
+        { at: "otaruSt", by: "walk", pass: true }, { at: "station", by: "train", pass: true }, { at: "motsu603", by: "walk" }, { at: "granbell", by: "subway" }
       ],
-      spots: ["takinami", "baal", "otaruCanal", "sakaimachi", "chiikawa", "musicbox", "letao", "potapotaOtaru", "tengu"],
+      spots: ["takinami", "baal", "otaruCanal", "sakaimachi", "chiikawa", "musicbox", "letao", "potapotaOtaru", "tengu", "motsu603"],
       timeline: [
         { t: "09:30", title: "飯店出發", note: "薄野搭南北線到札幌，轉 JR 快速 Airport 或普通車到小樽", type: "move" },
         { t: "10:30", t2: "11:15", title: "三角市場、小樽街區散步（滝波食堂可選）", note: "如果有時間有胃，可到三角市場的滝波食堂吃海鮮丼；不接受預約，需現場登記候位。若候位或用餐會影響 BAAL 就略過，11:15 左右前往 CAFE' BAAL 等候開門", type: "spot", place: "takinami" },
@@ -416,7 +420,8 @@ window.TRIP = {
         { t: "15:30", t2: "16:50", title: "天狗山纜車、夕陽及夜景", note: "日落約 16:04，纜車遇風雪可能停駛", type: "spot", place: "tengu" },
         { t: "17:00", t2: "18:00", title: "天狗山 → 小樽市區", note: "9 號巴士回本局前方向", type: "move" },
         { t: "18:00", t2: "18:40", title: "小樽運河夜間藍色點燈", note: "依當年度活動資訊與天氣", type: "spot", place: "otaruCanal" },
-        { t: "19:00", t2: "後", title: "JR 回札幌＋晚餐", note: "晚餐待定，視體力安排壽司或拉麵", type: "food", flag: "dinner-1219" }
+        { t: "19:00", t2: "19:45", title: "JR 小樽 → 札幌", note: "看完運河走回小樽站，搭快速或普通車到札幌站，約 35–50 分鐘", type: "move" },
+        { t: "20:00", t2: "22:00", title: "晚餐：博多餃子舎603 札幌駅前店（もつ鍋・餃子）", note: "20:00 已送出訂位申請，3 位大人，等店家確認。札幌站南口步行約 2 分鐘，札幌TRビル 2F；用餐 2 小時。吃完從さっぽろ站搭地鐵南北線 2 站到すすきの回飯店", type: "food", place: "motsu603", flag: "dinner-1219" }
       ],
       notes: ["CAFE' BAAL 週二至週日 11:30–14:30、17:30–21:00，週一公休；午餐調整至 11:30，14:50 前往天狗山的安排不變。", "ぽたぽたいちご 小樽堺町通り店為草莓大福備選，官網營業時間 11:00–17:00；有空、有胃再買，安排在上天狗山前，保留原本的 LeTAO 與天狗山行程。", "吉伊卡哇もぐもぐ本舗 12/19 是週六，要有前一晚 20:00 在 LINE 搶到的數位票才能進店；沒搶到就跳過，多留時間給 LeTAO 和音樂盒堂。平日（國定假日除外）可直接進店，但這趟只有週六去小樽。"]
     },
@@ -593,7 +598,7 @@ window.TRIP = {
 
   /* 出發前需完成事項（Notion 待辦，皆尚未勾選） */
   checklist: [
-    { id: "dinner-1219", text: "決定 12/19 小樽回札幌後的晚餐（目前未定，可視體力吃壽司或拉麵）" },
+    { id: "dinner-1219", text: "等店家確認 12/19（六）20:00 博多餃子舎603 札幌駅前店訂位（HOT PEPPER 目前「リクエスト中」，確認信會寄到註冊 email）；網路取消只到 12/18 17:00", link: "https://www.hotpepper.jp/strJ000957895/", linkText: "HOT PEPPER 店家頁" },
     { id: "chiikawa-ticket", text: "三人都先加 LINE「ちいかわもぐもぐ本舗」好友；12/18 20:00 準時搶 12/19（六）小樽店入店數位票，一人一張、先搶先贏", link: "https://lin.ee/Di0FUyj", linkText: "加 LINE 好友" },
     { id: "seat", text: "48 小時前選座位" },
     { id: "yen", done: true, text: "領日幣" },
@@ -618,6 +623,7 @@ window.TRIP = {
     { t: "德壽 K-place 預約", u: "https://yoyaku.toreta.in/k-place/" },
     { t: "大黑屋札幌2號店官方預約", u: "https://yoyaku.toreta.in/daikokuya-sapporo2go" },
     { t: "はちきょう 別亭おふくろ 官方預約", u: "https://yoyaku.toreta.in/hachikyo-ofukuro/" },
+    { t: "博多餃子舎603 札幌駅前店 HOT PEPPER", u: "https://www.hotpepper.jp/strJ000957895/" },
     { t: "CAFE' BAAL 營業資訊（週一公休）", u: "https://tabelog.com/tw/hokkaido/A0106/A010601/1052877/" },
     { t: "NOUILLES JAPONAISE とくいち 店家資訊（不接受訂位）", u: "https://tabelog.com/hokkaido/A0101/A010105/1073732/" },
     { t: "nana's green tea 札幌PARCO店", u: "https://sapporo.parco.jp/shop/detail/?cd=007628" },
@@ -643,6 +649,7 @@ window.TRIP = {
     pts: {
       cts: { ll: [42.788, 141.681], label: "新千歲機場" },
       station: { ll: [43.06866, 141.35079], label: "札幌站" },
+      motsu603: { ll: [43.06691, 141.35318], label: "もつ鍋" },
       granbell: { ll: [43.05609, 141.34582], label: "飯店" },
       natorigawa: { ll: [43.05745, 141.35579], label: "雪靴" },
       potapota: { ll: [43.05763, 141.35353], label: "草莓大福" },
