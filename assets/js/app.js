@@ -456,7 +456,7 @@
 
   /* ---------- 美食 ---------- */
   function renderFood() {
-    var order = ["potapota", "daikokuya", "sama", "nanas", "kinotoya", "kplace", "pal", "takinami", "baal", "letao", "potapotaOtaru", "motsu603", "okushiba", "hanamaru", "crab", "tokuichi", "jinguchaya", "hachikyo"];
+    var order = ["potapota", "daikokuya", "sama", "nanas", "kinotoya", "kplace", "pal", "takinami", "baal", "letao", "potapotaOtaru", "okushiba", "hanamaru", "crab", "tokuichi", "jinguchaya", "hachikyo"];
     $("#foodGrid").innerHTML = order.map(function (id) {
       var p = T.places[id];
       if (!p) return "";
